@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+  </head>
+  <!-- css link -->
+  <link rel="stylesheet" href="./style.css" />
+  <!-- bootstrap link -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+  />
+  <!-- fontawesome link -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+  />
+  <body>
+     <div class="home">
+      <!-- nav start -->
+      <nav>
+    <div class="sidemenu">
+
+        <div class="menu-link">
+            <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+        </div>
+
+        <!-- <p>Homme</p> -->
+    </div>
+    <div class="navbar">
+        <a href="/">
+            <div class="brand-logo">Portfolio</div>
+        </a>
+
+        <div class="nav-links">
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+               
+            </div>
+        </div>
+
+        <div class="hamburger-menu">
+            <div id="nav-icon1">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+</nav>
+      <!-- nav end -->
+      <!-- home start -->
+
+      <div
+        class="profileI d-flex justify-content-center g-5 align-items-center p-4"
+      >
+        <div class="profileText ">
+          <p class="intro ms-3 mt-5">
+            TURNING IDEAS INTO INTERACTIVE EXPERIENCES WITH
+          </p>
+          <p id="words" class="name ms-3">MYINT MOE THWE</p>
+          <p class="ms-3">
+            I build ideas into reality. As a Full‑Stack Developer, I design
+            sleek, intuitive interfaces and engineer powerful back‑end systems
+            that work together seamlessly.
+          </p>
+          <button class="p-2 border rounded-3 ms-3">
+            <a href="">Download CV</a>
+          </button>
+        </div>
+        <div class="profileImg mt-5">
+          <img
+            class="w-75 h-75 border rounded-circle m-5"
+            src="./images/image.png"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+    <!-- home end -->
+    <!-- about section start -->
+    <div class="about" id="about">
+      <div class="aboutContainer d-flex">
+        <div class="aboutImg">
+          <img src="./images/finalOrbit.png" alt="" />
+        </div>
+        <div class="aboutText">
+          <h2 class="aboutTitle pt-1 mt-5 ms-3">About me</h2>
+          <div class="aboutPara m-3">
+            <p class="aboutme">
+              Currently,Computer Engineering student at Mandalay Technological
+              University with a growing passion for web development. I’m
+              actively learning Node.js, Java, and PHP, building projects that
+              sharpen my skills in backend logic full‑stack application
+              design.<span id="dots">...</span>
+              <span id="moreText"
+                >Beyond coding, I enjoy exploring modern UI/UX approaches to
+                make applications both functional and user‑friendly. My goal is
+                to keep expanding my technical expertise while creating
+                practical solutions that empower people and communities.</span
+              >
+            </p>
+            <a onclick="moreBtn()" id="myBtn" class="text-decoration-none">
+              Read more
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- about end -->
+    <!-- skill start -->
+    <div class="skillContainer">
+      <h2 class="text-center pt-4">My Skills</h2>
+      <p class="title text-center">I deliver full‑stack web solutions that fuse technical precision with modern UI/UX and creative branding.</p>
+      <div class="skill d-flex m-5 justify-content-center align-items-center">
+        <div class="techSkill">
+          <h3 class="text-center  pt-3">Technical Skills</h3>
+          <div class="p-3">
+            <h6 class="">HTML</h6>
+            <div class="skillBox">
+              <div class="skills html"></div>
+            </div>
+          </div>
+          <div class="p-3">
+            <h6 class="">CSS</h6>
+            <div class="skillBox">
+              <div class="skills css"></div>
+            </div>
+          </div>
+          <div class="p-3">
+            <h6 class="">JavaScript</h6>
+            <div class="skillBox">
+              <div class="skills js"></div>
+            </div>
+          </div>
+          <div class="p-3">
+            <h6 class="">Java</h6>
+            <div class="skillBox">
+              <div class="skills java"></div>
+            </div>
+          </div>
+          <div class="p-3">
+            <h6 class="">PHP</h6>
+            <div class="skillBox">
+              <div class="skills php"></div>
+            </div>
+          </div>
+          
+        </div>
+        <div class="techSkill p-1">
+          
+          
+          <div class="p-3">
+            <h6 class="">Node.js</h6>
+            <div class="skillBox">
+              <div class="skills node"></div>
+            </div>
+          </div>
+          <div class="p-3">
+            <h6 class="">React.js</h6>
+            <div class="skillBox">
+              <div class="skills react"></div>
+            </div>
+          </div>
+          <h3 class="text-center fs-4 pt-3">Language Skills</h3>
+
+          <div class="p-3">
+            <h6 class="">English</h6>
+            <div class="skillBox">
+              <div class="skills english"></div>
+            </div>
+          </div>
+          <div class="p-3">
+            <h6 class="">Japanese</h6>
+            <div class="skillBox">
+              <div class="skills japanese"></div>
+            </div>
+          </div>
+          <div class="p-3">
+            <h6 class="">Chinese</h6>
+            <div class="skillBox">
+              <div class="skills china"></div>
+            </div>
+          </div>
+      </div>
+    </div>
+    <!-- skill session end -->
+
+    <!-- services start -->
+     <div class="serviceContainer" id="services">
+      <div class="serviceBox">
+      <h6 class="what text-center">What I will do for you</h6>
+      <h2 class="text-center">Services</h2>
+      <div class="services">
+        <div class="frontend p-4">
+        <i class="fa-brands fa-react fs-1 pb-2"></i> 
+         <h4>Front-end Development</h4>
+          <p> Creating responsive, user‑friendly interfaces with HTML, CSS, JavaScript, React, and Bootstrap.
+            A clean, responsive dashboard where users can create, edit, and track tasks. Interactive components like drag‑and‑drop task cards, progress bars, and filters make the interface intuitive.</p>
+        </div>
+        <div class="backend p-4">
+<i class="fa-brands fa-node-js pb-2 fs-1"></i>          <h4>Back-end Development</h4>
+          <p>Building secure server logic and APIs using Node.js, Express, PHP, or Java.Secure APIs handle user authentication, task creation, updates, and notifications. Business logic ensures deadlines trigger reminders and tasks are synced across devices.
+
+
+
+</p>
+        </div>
+        <div class="db p-4">
+<i class="fa-solid fa-database pb-2 fs-1"></i>          <h4>Database Management</h4>
+          <p>Designing and maintaining MySQL or MongoDB databases for reliable data storage.Stores user accounts, task details, and activity logs. Optimized queries allow fast retrieval of tasks, while backups and indexing ensure reliability and scalability.
+
+</p>
+        </div>
+      </div>
+
+      </div>
+     </div>
+     <!-- service end -->
+
+     <!-- contact start -->
+      <div class="contactContainer" id="contact">
+        <div class="contact">
+          <div class="contactText">
+          <h3>Get in Touch</h3>
+          <h6>I'd like to hear from you</h6>
+          <p>If you have any inquires or just want to say hi, please use the contact!</p></div>
+          <div class="icon">
+          <i class="fa-brands fa-facebook"></i><i class="fa-brands fa-github"></i><i class="fa-brands fa-linkedin"></i><br>
+          <p>Email:myintmoethwe5@gmail.com</p>
+          <p>Phone: +959768287599</p>
+          <p>Mandalay,Myanmar</p>
+          </div>
+        </div>
+        <div class="contactForm"></div>
+      </div>
+  </body>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="./index.js"></script>
+</html>

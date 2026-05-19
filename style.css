@@ -1,0 +1,588 @@
+:root {
+  --bg-color: rgb(6, 6, 45);
+  --secondary-color: rgb(25, 25, 67);
+  --text-color: white;
+}
+:root {
+  /* Fluid font sizes */
+  --fs-body: clamp(0.9rem, 1.5vw, 1.1rem);
+  --fs-service: clamp(1rem, 2vw, 1.3rem);
+  --fs-heading: clamp(1.5rem, 3vw, 2.2rem);
+  --fs-title: clamp(2rem, 4vw, 3rem);
+}
+
+body {
+  font-size: var(--fs-body);
+}
+
+.serviceContainer h2,
+.services .frontend,
+.services .backend,
+.services .db,
+.services .api,
+.services .uiux,
+.services .deployment {
+  font-size: var(--fs-service);
+}
+
+.section-title,
+.skillContainer h2,
+.aboutText h2 {
+  font-size: var(--fs-heading);
+}
+
+.brand-logo,
+.profileText .name {
+  font-size: var(--fs-title);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: red;
+}
+/* home start */
+.home {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+}
+/* navbar */
+
+.sidemenu {
+  position: fixed;
+  left: 0;
+  top: 0;
+  transform: translateX(-100%);
+  width: 50%;
+  height: 100%;
+  display: none;
+  flex-direction: row;
+  padding: 30px;
+  z-index: 2;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.06);
+  /* border-radius: 16px; */
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.4px);
+  -webkit-backdrop-filter: blur(7.4px);
+  border: 1px solid rgba(255, 255, 255, 0.39);
+
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+.sidemenu.active {
+  transform: translateX(0);
+}
+.main-content {
+  transition: filter 0.5s ease-in-out;
+}
+
+.main-content.dimmed {
+  filter: brightness(0.6);
+}
+
+.navbar {
+  padding: 30px;
+  width: 100%;
+  /* height: 20px; */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position: absolute;
+  z-index: 1;
+  /*background-color: red;*/
+}
+.navbar a:has(.brand-logo) {
+  text-decoration: none;
+}
+.navbar .brand-logo {
+  margin-left: 30px;
+  color: white;
+}
+.navbar .nav-links {
+  text-decoration: none;
+  display: flex;
+  margin-right: 20px;
+  gap: 1rem;
+  justify-content: space-between;
+}
+.navbar .nav-links a {
+  color: white;
+  text-decoration: none;
+}
+/* Icon 1 */
+
+.navbar .hamburger-menu {
+  display: none;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.navbar .hamburger-menu p {
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease-in-out;
+}
+#nav-icon1 {
+  width: 26px; /* reduced from 36px */
+  height: 20px; /* reduced from 30px */
+  transform: rotate(0deg);
+  transition: 0.5s ease-in-out;
+  cursor: pointer;
+  margin-right: 30px;
+  position: relative;
+}
+
+#nav-icon1 span {
+  display: block;
+  position: absolute;
+  height: 4px; /* thinner lines */
+  width: 100%;
+  background: white;
+  border-radius: 4px;
+  opacity: 1;
+  left: 0;
+  transform: rotate(0deg);
+  transition: 0.25s ease-in-out;
+}
+
+#nav-icon1 span:nth-child(1) {
+  top: 0px;
+}
+
+#nav-icon1 span:nth-child(2) {
+  top: 8px; /* adjusted spacing */
+}
+
+#nav-icon1 span:nth-child(3) {
+  top: 16px;
+}
+
+/* Open state adjustments */
+#nav-icon1.open span:nth-child(1) {
+  top: 8px;
+  transform: rotate(135deg);
+}
+
+#nav-icon1.open span:nth-child(2) {
+  opacity: 0;
+  left: -30px; /* adjust to match smaller size */
+}
+
+#nav-icon1.open span:nth-child(3) {
+  top: 8px;
+  transform: rotate(-135deg);
+}
+
+.menu-link {
+  text-align: center;
+  text-decoration: none;
+  border-radius: 1.8rem;
+}
+.menu-link a {
+  text-decoration: none;
+  color: var(--text-color);
+}
+.menu-link:hover {
+  /* padding: 0.6rem; */
+  border-radius: 1.8rem;
+}
+.menu-link > div {
+  color: white;
+  z-index: 3;
+  padding: 0.4rem 0.6rem;
+  border-radius: 0.8rem;
+  transition: all 0.1s ease-in;
+}
+.menu-link > div:hover {
+  background-color: rgba(255, 255, 255, 0.5);
+  box-shadow: inset -2px -2px 2px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(2px);
+}
+
+.menu-link {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+.menu-link > div {
+  /* gap: 0.5rem; */
+  width: 100%;
+}
+@media (max-width: 1200px) {
+  .navbar .nav-links {
+    display: none;
+  }
+  .sidemenu {
+    display: flex;
+  }
+  .navbar .hamburger-menu {
+    display: flex;
+  }
+}
+/* profile start */
+.profileI {
+  margin-left: 10%;
+  width: 80%;
+  animation: fadeIn 1s linear;
+  animation-timeline: scroll-fade;
+  animation-range: entry 0% cover 50%;
+}
+
+.profileI button {
+  background-color: rgb(100, 140, 248);
+}
+.profileI button a {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+/* aboutSession */
+.about {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  animation: fadeIn 1s linear;
+  animation-timeline: scroll-fade;
+  animation-range: entry 50% cover 50%;
+}
+.aboutText #moreText {
+  display: none;
+}
+.aboutImg img {
+  max-width: 800px;
+  width: 100%;
+  position: relative;
+  animation: bounce 2s infinite;
+}
+@keyframes bounce {
+  0%,
+  100% {
+    top: 0;
+  }
+  50% {
+    top: 10px;
+  }
+}
+
+/* skill session */
+.skillContainer {
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  min-height: 90vh;
+}
+.skill {
+  gap: 10%;
+}
+.skillContainer .techSkill {
+  background-color: var(--bg-color);
+  width: 30%;
+  border: 1px solid white;
+  border-radius: 10px;
+}
+.skillBox {
+  background-color: var(--text-color);
+  border: 0.5px solid rgb(73, 125, 222);
+  border-radius: 30px;
+}
+.skills {
+  text-align: right;
+  padding: 3px;
+}
+.html {
+  width: 90%;
+  background-color: rgb(73, 125, 222);
+}
+.css {
+  width: 90%;
+  background-color: rgb(73, 125, 222);
+}
+.js {
+  width: 60%;
+  background-color: rgb(73, 125, 222);
+}
+.java {
+  width: 70%;
+  background-color: rgb(73, 125, 222);
+}
+.php {
+  width: 40%;
+  background-color: rgb(73, 125, 222);
+}
+.node {
+  width: 30%;
+  background-color: rgb(73, 125, 222);
+}
+.react {
+  width: 10%;
+  background-color: rgb(73, 125, 222);
+}
+.english {
+  width: 80%;
+  background-color: rgb(73, 125, 222);
+}
+.japanese {
+  width: 60%;
+  background-color: rgb(73, 125, 222);
+}
+.china {
+  width: 40%;
+  background-color: rgb(73, 125, 222);
+}
+/* service */
+.serviceContainer {
+  background-color: var(--bg-color);
+  position: relative;
+}
+.serviceBox {
+  position: absolute;
+  top: 5%;
+}
+.services {
+  display: flex;
+  text-align: center;
+  margin: 5%;
+  gap: 10%;
+  min-height: clamp(240px, 30vw, 320px);
+}
+.services .frontend,
+.backend,
+.db,
+.api,
+.uiux,
+.deployment {
+  border: 1px solid white;
+  border-radius: 10px;
+}
+.services i {
+  color: rgb(73, 125, 222);
+}
+.contact {
+  position: relative;
+  background-image: url(./images/loc.png);
+  object-fit: cover;
+  display: grid;
+  min-height: 80vh;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  grid-auto-rows: 100px;
+  grid-template-areas:
+    "a a a a "
+    "c c c c";
+}
+.contact::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1;
+}
+.contactText {
+  position: relative;
+  z-index: 2;
+  grid-area: a;
+  margin-top: 100px;
+  align-self: center;
+  margin-left: 5%;
+}
+.icon {
+  position: relative;
+  z-index: 2;
+  margin-top: 100px;
+  grid-area: c;
+  align-self: center;
+  margin-left: 5%;
+}
+.icon i {
+  margin-top: 100px;
+
+  font-size: 2rem;
+  padding-bottom: 10px;
+}
+@media screen and (min-width: 300px) {
+  .brand-logo {
+    font-size: 1.5rem;
+    margin-left: 10px;
+  }
+  .profileI {
+    flex-direction: column;
+  }
+
+  .aboutImg img {
+    width: 100vw;
+  }
+  .aboutContainer {
+    flex-direction: column;
+  }
+  .skill {
+    flex-direction: column;
+  }
+  .skill .techSkill {
+    width: 80%;
+    margin-bottom: 30px;
+  }
+  .serviceContainer {
+    min-height: 150vh;
+  }
+  .services {
+    flex-direction: column;
+  }
+  .services .frontend,
+  .backend {
+    margin-bottom: 30px;
+  }
+}
+@media screen and (min-width: 576px) {
+  .brand-logo {
+    margin-left: 10px;
+  }
+  .profileI {
+    flex-direction: column;
+  }
+
+  .aboutImg img {
+    width: 120vw;
+  }
+  .aboutContainer {
+    flex-direction: column;
+  }
+  .skill {
+    flex-direction: column;
+  }
+  .skill .techSkill {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+  .services {
+    flex-direction: column;
+  }
+  .services .frontend,
+  .backend {
+    margin-bottom: 30px;
+  }
+}
+@media screen and (min-width: 768px) {
+  .brand-logo {
+    margin-left: 10px;
+  }
+  .profileI {
+    flex-direction: column;
+  }
+
+  .aboutImg img {
+    width: 100vw;
+  }
+  .aboutContainer {
+    flex-direction: column;
+  }
+  .aboutme {
+    font-size: 1.3rem;
+  }
+  .skill {
+    flex-direction: row;
+  }
+  .skill .techSkill {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .services {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services .frontend,
+  .backend {
+    margin-bottom: 30px;
+  }
+
+  @media screen and (min-width: 992px) {
+    .brand-logo {
+      margin-left: 10px;
+    }
+    .profileI {
+      flex-direction: column;
+    }
+
+    .aboutImg img {
+      width: 100vw;
+    }
+    .aboutContainer {
+      flex-direction: column;
+    }
+    .aboutText h2 {
+      font-size: 1.2rem;
+    }
+
+    .skill {
+      flex-direction: row;
+    }
+    .skill .techSkill {
+      margin-bottom: 30px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    }
+    .what {
+      font-size: 1rem;
+    }
+    .services .frontend,
+    .backend {
+      margin-bottom: 30px;
+    }
+  }
+  @media screen and (min-width: 1200px) {
+    .brand-logo {
+      margin-left: 10px;
+    }
+    .profileI {
+      flex-direction: row;
+    }
+
+    .aboutImg img {
+      width: 800px;
+    }
+    .aboutContainer {
+      flex-direction: row;
+    }
+
+    .skill {
+      flex-direction: row;
+    }
+    .skill .techSkill {
+      width: 30%;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .what {
+      font-size: 1rem;
+    }
+    .services .frontend,
+    .backend {
+      margin-bottom: 30px;
+    }
+    .services .frontend {
+      font-size: 1.2rem;
+    }
+    .services .backend {
+      font-size: 1.2rem;
+    }
+    .services .db {
+      font-size: 1.2rem;
+    }
+  }
+}
